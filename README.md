@@ -50,5 +50,5 @@ Evaluating the internal coefficients (`model.coef_`) sorted by predictive impact
 
 ## 📁 Repository File Structure
 * `insurance.csv` - Raw structured text data containing medical billing profiles.
-* `Medical_Cost_Regression.ipynb` - Commented Jupyter Notebook detailing the code execution, regression equations, and Seaborn charts.
+* `task_4.ipynb` - Commented Jupyter Notebook detailing the code execution, regression equations, and Seaborn charts.
 * `README.md` - Executive project brief summary.
